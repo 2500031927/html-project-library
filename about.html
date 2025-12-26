@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resources | EduLibrary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Resources</h1>
+    <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+    </nav>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Search Resources</h2>
+        <input type="text" id="searchInput" class="input-box" placeholder="Search by subject...">
+        <p class="msg" id="searchMsg"></p>
+    </section>
+
+    <section class="card">
+        <h2>Available Resources</h2>
+        <ul>
+            <li class="resource-item">
+                <span>Mathematics Textbook</span>
+                <button class="download-btn">Download</button>
+            </li>
+            <li class="resource-item">
+                <span>Physics Notes</span>
+                <button class="download-btn">Download</button>
+            </li>
+            <li class="resource-item">
+                <span>C Programming Guide</span>
+                <button class="download-btn">Download</button>
+            </li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>User Feedback</h2>
+        <textarea id="feedback" class="input-box" rows="4"
+        placeholder="Enter your feedback..."></textarea>
+        <button class="primary-btn" id="feedbackBtn">Submit</button>
+        <p class="msg" id="feedbackMsg"></p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 EduLibrary</p>
+</footer>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const items = document.querySelectorAll(".resource-item");
+const searchMsg = document.getElementById("searchMsg");
+
+searchInput.addEventListener("keyup", () => {
+    const value = searchInput.value.toLowerCase();
+    let found = false;
+
+    items.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        if (text.includes(value)) {
+            item.style.display = "flex";
+            found = true;
+        } else {
+            item.style.display = "none";
+        }
+    });
+
+    searchMsg.textContent = found || value === ""
+        ? ""
+        : "No matching resources found";
+});
+
+document.querySelectorAll(".download-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+        alert("Your download will start shortly.");
+    });
+});
+
+const feedbackBtn = document.getElementById("feedbackBtn");
+const feedback = document.getElementById("feedback");
+const feedbackMsg = document.getElementById("feedbackMsg");
+
+feedbackBtn.addEventListener("click", () => {
+    if (feedback.value.trim() === "") {
+        feedbackMsg.textContent = "Please enter feedback before submitting.";
+        feedbackMsg.className = "msg error";
+    } else {
+        feedbackMsg.textContent = "Thank you! Your feedback has been recorded.";
+        feedbackMsg.className = "msg success";
+        feedback.value = "";
+    }
+});
+</script>
+
+</body>
+</html>

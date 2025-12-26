@@ -1,0 +1,108 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f8fafc;
+    margin: 0;
+    color: #1e293b;
+}
+
+header {
+    background: #2563eb;
+    color: white;
+    padding: 1.2em;
+    text-align: center;
+}
+
+.nav-link {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 2em;
+}
+
+.card {
+    background: white;
+    padding: 1.5em;
+    border-radius: 12px;
+    margin-bottom: 1.8em;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.primary-btn {
+    background: #0f766e;
+    color: white;
+    border: none;
+    padding: 0.7em 1.6em;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: #115e59;
+}
+
+.input-box {
+    width: 100%;
+    padding: 0.6em;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    margin-bottom: 0.8em;
+}
+
+.resource-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8em;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.download-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.4em 1em;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background: #1d4ed8;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+}
+
+.list li {
+    margin: 0.5em 0;
+}
+
+.msg {
+    margin-top: 0.6em;
+    font-size: 0.9em;
+}
+
+.success {
+    color: #16a34a;
+}
+
+.error {
+    color: #dc2626;
+}
+
+footer {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}

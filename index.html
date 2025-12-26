@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduLibrary App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>EduLibrary</h1>
+    <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+    </nav>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Welcome to EduLibrary</h2>
+        <p>
+            A reliable educational platform to search, download,
+            and manage study resources efficiently.
+        </p>
+        <button class="primary-btn" id="learnBtn">Get Started</button>
+        <p class="msg" id="homeMsg"></p>
+    </section>
+
+    <section class="card">
+        <h2>Why Choose Us?</h2>
+        <ul class="list">
+            <li>✔ Verified educational content</li>
+            <li>✔ Simple and fast access</li>
+            <li>✔ User-friendly interface</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 EduLibrary. All rights reserved.</p>
+</footer>
+
+<script>
+const learnBtn = document.getElementById("learnBtn");
+const homeMsg = document.getElementById("homeMsg");
+
+learnBtn.addEventListener("click", () => {
+    homeMsg.textContent = "Redirecting you to explore resources...";
+    homeMsg.classList.add("success");
+});
+</script>
+
+</body>
+</html>
